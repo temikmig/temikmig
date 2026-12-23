@@ -51,6 +51,8 @@ _Специализируюсь на разработке масштабируе
   <img src="https://img.shields.io/badge/PHP-Intermediate-777bb4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Prisma-Intermediate-0c344b?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/OracleSQL-Intermediate-ff0000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-Intermediate-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
@@ -58,11 +60,27 @@ _Специализируюсь на разработке масштабируе
 
 ## Основные проекты
 
-### Опросник VoteAX
+### VoteAX – опросник с голосованием по QR
 
-Опросы для встреч и выступлений. Ведущий выводит QR-код на проектор, участники голосуют с телефона и видят общий итог. Стек — Next.js, TypeScript, FastAPI и PostgreSQL.
+<p align="center">
+  <img src="./screenshots/voteax-projector.png" width="600" alt="Экран опроса VoteAX с QR-кодом и результатами"/>
+</p>
 
-[Демо](https://voteax-live.vercel.app/) · [Код](https://github.com/temikmig/voteax) · [Релиз v1.0.0](https://github.com/temikmig/voteax/releases/tag/v1.0.0)
+_Опросы для встреч и выступлений. Ведущий показывает QR-код на проекторе, а участники голосуют с телефона и видят общий итог. Сервер на Python с FastAPI принимает голоса, подсчитывает результаты и закрывает опрос по команде ведущего._
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js-20232A?style=for-the-badge&logo=nextdotjs" />
+  <img src="https://img.shields.io/badge/TypeScript-20232A?style=for-the-badge&logo=typescript" />
+  <img src="https://img.shields.io/badge/Python-20232A?style=for-the-badge&logo=python" />
+  <img src="https://img.shields.io/badge/FastAPI-20232A?style=for-the-badge&logo=fastapi" />
+  <img src="https://img.shields.io/badge/PostgreSQL-20232A?style=for-the-badge&logo=postgresql" />
+</p>
+
+[Смотреть README проекта](https://github.com/temikmig/voteax)
+
+[Попробовать онлайн](https://voteax-live.vercel.app/)
+
+[Релиз v1.0.0](https://github.com/temikmig/voteax/releases/tag/v1.0.0)
 
 ---
 
