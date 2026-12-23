@@ -58,6 +58,14 @@ _Специализируюсь на разработке масштабируе
 
 ## Основные проекты
 
+### Опросник VoteAX
+
+Опросы для встреч и выступлений. Ведущий выводит QR-код на проектор, участники голосуют с телефона и видят общий итог. Стек — Next.js, TypeScript, FastAPI и PostgreSQL.
+
+[Демо](https://voteax-live.vercel.app/) · [Код](https://github.com/temikmig/voteax) · [Релиз v1.0.0](https://github.com/temikmig/voteax/releases/tag/v1.0.0)
+
+---
+
 ### mySmit – корпоративная система учета и управления для RedLine
 
 <p align="center">
